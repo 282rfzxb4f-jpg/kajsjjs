@@ -1,0 +1,6 @@
+{
+  "name": "Delta Client Launcher & Developer Admin Suite",
+  "description": "Полнофункциональный лаунчер Minecraft 1.16.5 - 1.21.4 и интерфейс Delta Client с админ-панелью разработчика d3xcore, системой лицензионных ключей, обходами GrimAC/Matrix и полным доступом.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
